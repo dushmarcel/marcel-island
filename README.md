@@ -15,7 +15,7 @@ A small island at the top of your Windows screen, and a Dock at the bottom. Inst
 
 You need Windows 11, or Windows 10 version 2004 or newer (64-bit).
 
-1. Download **Marcel.Island.Setup.zip** from [Releases](../../releases/latest).
+1. [**Download Marcel Island**](https://github.com/dushmarcel/marcel-island/releases/latest/download/Marcel.Island.Setup.zip) (79 MB).
 2. Right-click the file, choose **Extract All**, and open the new folder.
 3. Open **Setup.exe** and choose the Island, the Dock or both.
 
