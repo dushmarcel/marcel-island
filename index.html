@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Marcel Island for Windows</title>
+<meta name="description" content="A small island at the top of your Windows screen, and a Dock at the bottom. Free download.">
+<link rel="icon" href="icon128.png">
+<style>
+  :root { color-scheme: dark; }
+  * { box-sizing: border-box; }
+  body { margin: 0; color: #f5f5f7; background: #0c1636; font: 18px/29px "Segoe UI Variable Text", "Segoe UI", system-ui, sans-serif; }
+  .top { background: radial-gradient(900px 620px at 76% 45%, #2f74e6, transparent 70%), linear-gradient(160deg, #0c1636, #1a48ad); }
+  .wide { max-width: 1120px; margin: 0 auto; padding: 0 28px; }
+  .hero { display: grid; grid-template-columns: 1fr 1.05fr; gap: 56px; align-items: center; padding-top: 88px; padding-bottom: 96px; }
+  .hero > * { min-width: 0; }
+  .hero > img { width: 100%; height: auto; filter: drop-shadow(0 26px 50px #0008); }
+  .name { display: flex; align-items: center; gap: 12px; margin-bottom: 26px; font: 700 24px/1.4 "Segoe Script", "Segoe UI", cursive; }
+  .name img { width: 64px; height: 64px; margin-left: -8px; }
+  h1, h2, h3 { font-family: "Segoe UI Variable Display", "Segoe UI", system-ui, sans-serif; margin: 0; text-wrap: balance; }
+  h1 { font-size: clamp(36px, 5vw, 54px); line-height: 1.14; letter-spacing: -0.5px; margin-bottom: 18px; }
+  h2 { font-size: 32px; line-height: 40px; margin-bottom: 28px; }
+  h3 { font-size: 20px; margin-bottom: 6px; }
+  p { margin: 0; text-wrap: pretty; }
+  .hero p { color: #dbe7ff; }
+  .get { display: inline-block; margin: 30px 0 14px; padding: 14px 28px; border-radius: 14px; background: #fff; color: #0c2f7a; font-weight: 650; text-decoration: none; }
+  .get:hover { background: #e4eeff; }
+  .hero .small, footer { font-size: 15px; line-height: 23px; color: #c3d4fb; }
+  :focus-visible { outline: 3px solid #9cc4ff; outline-offset: 3px; }
+  section { padding: 76px 0; }
+  .plain { background: #1e1e20; }
+  .parts { display: grid; grid-template-columns: repeat(2, 1fr); gap: 34px 56px; }
+  .parts p, .steps li { color: #c7c7cc; }
+  .steps { max-width: 700px; margin: 0; padding-left: 24px; }
+  .steps li { margin-bottom: 14px; padding-left: 8px; }
+  .steps b { color: #f5f5f7; }
+  a { color: #8bbcff; }
+  footer { padding: 36px 0 60px; }
+  footer p { margin-bottom: 10px; max-width: 760px; }
+  @media (max-width: 860px) { .hero { grid-template-columns: 1fr; gap: 44px; padding-top: 48px; padding-bottom: 60px; } .parts { grid-template-columns: 1fr; } section { padding: 56px 0; } }
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="wide hero">
+    <div>
+      <div class="name"><img src="icon128.png" alt="">Marcel Island</div>
+      <h1>A small island at the top of your screen</h1>
+      <p>It shows the song that is playing, its lyrics line by line, the time and your calendar. A Dock for your apps comes with it.</p>
+      <a class="get" href="https://github.com/dushmarcel/marcel-island/releases/latest/download/Marcel.Island.Setup.zip">Download for Windows</a>
+      <p class="small">Free, 79 MB. For Windows 11, or Windows 10 version 2004 or newer (64-bit).</p>
+    </div>
+    <img src="lyrics.png" width="1170" height="708" alt="The lyrics window of Marcel Island. The line being sung is highlighted.">
+  </div>
+</header>
+
+<main>
+  <section class="plain"><div class="wide">
+    <h2>What you get</h2>
+    <div class="parts">
+      <div><h3>The Island</h3><p>Time, music, battery and calendar in a small bar at the top of the screen.</p></div>
+      <div><h3>The Dock</h3><p>Your apps along the bottom, growing as you point at them. It takes the place of the taskbar while it is open.</p></div>
+      <div><h3>Lyrics that stay in front</h3><p>Pin the lyrics, and they float above your other windows until you unpin them.</p></div>
+      <div><h3>Captions as lyrics</h3><p>When a song has no lyrics, the Island can show the captions of its YouTube video. This needs a small extension for Google Chrome.</p></div>
+    </div>
+  </div></section>
+
+  <section><div class="wide">
+    <h2>How to install it</h2>
+    <ol class="steps">
+      <li>Click <b>Download for Windows</b> above.</li>
+      <li>Right-click the downloaded file, choose <b>Extract All</b>, and open the new folder.</li>
+      <li>Open <b>Setup.exe</b> and choose the Island, the Dock or both.</li>
+      <li>Windows may say "Windows protected your PC", because the app is new and not signed. Click <b>More info</b>, then <b>Run anyway</b>. Only do this if you downloaded it from this page.</li>
+    </ol>
+  </div></section>
+</main>
+
+<footer class="plain"><div class="wide">
+  <p>Marcel Island has no account, no ads and no statistics. It looks up lyrics at <a href="https://lrclib.net">LRCLIB</a> by the name of the song. Lyrics belong to their owners. If you connect a calendar, it reads that calendar from the address you give it.</p>
+  <p><a href="privacy.html">Privacy policy of the Chrome extension</a> &nbsp;·&nbsp; <a href="https://github.com/dushmarcel/marcel-island/issues">Questions and problems</a></p>
+  <p>© 2026 the maker of Marcel Island. All rights reserved. An independent app, not made or supported by Microsoft, Google, YouTube or Apple.</p>
+</div></footer>
+</body>
+</html>
